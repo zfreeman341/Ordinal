@@ -4,6 +4,24 @@ Ordinal is a local-first fantasy football draft tool. It will combine traceable
 analysis, league-specific rules, and live or manual draft picks into an
 explainable draft board.
 
+## Current MVP
+
+- Stateful snake-draft sessions with configurable scoring, roster construction,
+  team count, and user draft position
+- Manual picks plus roster-constrained ESPN-order simulation
+- A persisted source basket containing ESPN experimental projections, Fantasy
+  Football Calculator ADP, and official MyFantasyLeague ADP
+- Source weights learned from prior-season within-position rank accuracy
+- League-specific replacement baselines and VORP
+- One-following-turn look-ahead that uses ADP only to estimate availability
+- Visible source weights, projection confidence, and per-player reasoning
+
+The engine is an evidence-backed MVP, not a validated win-probability model.
+Current limitations include one-season source calibration, name-based
+cross-source identity, an undocumented ESPN projection endpoint, and no
+injury/news adjustment. See
+[`docs/decisions/003-reliability-weighted-vorp.md`](docs/decisions/003-reliability-weighted-vorp.md).
+
 ## Architecture
 
 - `apps/web`: React and TypeScript single-page application built with Vite
