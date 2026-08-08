@@ -1,0 +1,24 @@
+# Local data and secrets
+/data/*
+!/data/.gitkeep
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+# TypeScript
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
